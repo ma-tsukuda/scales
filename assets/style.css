@@ -1,0 +1,112 @@
+/* 築田 誠 研究室 公開尺度サイト 共通スタイル */
+:root {
+  --ink: #1f2a33;
+  --sub: #55636e;
+  --line: #d9dee2;
+  --bg: #fbfaf7;
+  --card: #ffffff;
+  --accent: #1d5c63;
+  --accent-soft: #e6f0f0;
+  --f1: #2f6f8f;
+  --f2: #8a5a2b;
+  --f3: #5b6e2e;
+  --f4: #7a3e62;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif;
+  font-size: 16px;
+  line-height: 1.85;
+}
+a { color: var(--accent); }
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+/* Top bar */
+.topbar { background: #fff; border-bottom: 1px solid var(--line); font-size: 0.88rem; }
+.topbar .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 8px; padding-bottom: 8px; gap: 12px; flex-wrap: wrap; }
+.topbar a { text-decoration: none; color: var(--sub); }
+.topbar a:hover { color: var(--accent); }
+.topbar .home { font-weight: 600; color: var(--ink); }
+
+/* Hero */
+header.hero { background: var(--accent); color: #fff; padding: 48px 0 40px; }
+.hero .kicker { font-size: 0.85rem; letter-spacing: 0.12em; opacity: 0.85; margin: 0 0 8px; }
+.hero h1 { font-size: 2rem; line-height: 1.35; margin: 0 0 6px; font-weight: 700; }
+.hero .en { font-size: 1rem; opacity: 0.9; margin: 0 0 18px; }
+.hero .lead { max-width: 700px; margin: 0; font-size: 1.02rem; }
+.badges { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+.badge { border: 1px solid rgba(255,255,255,0.55); border-radius: 999px; padding: 2px 14px; font-size: 0.85rem; }
+.hero .actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+.btn-light { display: inline-block; background: #fff; color: var(--accent); border-radius: 6px; padding: 8px 18px; font-weight: 600; text-decoration: none; font-size: 0.95rem; }
+.btn-ghost { display: inline-block; border: 1px solid rgba(255,255,255,0.7); color: #fff; border-radius: 6px; padding: 7px 18px; text-decoration: none; font-size: 0.95rem; }
+
+/* Section nav */
+nav.toc { position: sticky; top: 0; z-index: 10; background: rgba(251,250,247,0.96); border-bottom: 1px solid var(--line); }
+nav.toc ul { list-style: none; margin: 0 auto; padding: 10px 24px; max-width: 920px; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.9rem; }
+nav.toc a { text-decoration: none; color: var(--sub); }
+nav.toc a:hover { color: var(--accent); }
+
+main section { padding: 40px 0 8px; }
+h2 { font-size: 1.4rem; margin: 0 0 16px; padding-left: 12px; border-left: 5px solid var(--accent); line-height: 1.4; }
+h3 { font-size: 1.08rem; margin: 24px 0 8px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; }
+.note { background: var(--accent-soft); border-radius: 8px; padding: 14px 18px; font-size: 0.95rem; }
+.warn { background: #fdf3e7; border-left: 4px solid #c9822b; border-radius: 6px; padding: 12px 16px; font-size: 0.95rem; }
+.small { font-size: 0.9rem; color: var(--sub); }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f1f3f4; font-weight: 600; }
+td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.table-scroll { overflow-x: auto; }
+
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 600; color: #fff; border-radius: 4px; padding: 0 8px; white-space: nowrap; }
+.tag.f1 { background: var(--f1); }
+.tag.f2 { background: var(--f2); }
+.tag.f3 { background: var(--f3); }
+.tag.f4 { background: var(--f4); }
+.rev { display: inline-block; font-size: 0.75rem; color: #a33; border: 1px solid #d9a0a0; border-radius: 4px; padding: 0 6px; margin-left: 4px; white-space: nowrap; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+.stats .card { padding: 14px 16px; }
+.stat { font-size: 1.6rem; font-weight: 700; color: var(--accent); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat-label { font-size: 0.85rem; color: var(--sub); }
+
+/* Questionnaire table */
+.q-instr { margin: 0 0 12px; }
+.q-table td.no { width: 2.5em; text-align: center; font-variant-numeric: tabular-nums; }
+.q-table td.sub { width: 8.5em; }
+.scale-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.9rem; margin: 12px 0 0; color: var(--sub); }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 12px 0 16px; }
+.toolbar label { font-size: 0.9rem; color: var(--sub); }
+.btn { display: inline-block; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: 8px 18px; font-size: 0.95rem; cursor: pointer; font-family: inherit; text-decoration: none; }
+.btn:hover { filter: brightness(1.1); }
+.btn.outline { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
+
+/* Hub cards */
+.scale-card { display: flex; flex-direction: column; gap: 6px; }
+.scale-card h3 { margin: 0; font-size: 1.15rem; }
+.scale-card .meta { font-size: 0.85rem; color: var(--sub); }
+.scale-card .links { margin-top: auto; padding-top: 10px; display: flex; gap: 10px; flex-wrap: wrap; }
+
+.cite { font-size: 0.93rem; background: #f4f5f6; border-radius: 6px; padding: 12px 16px; margin: 8px 0; overflow-wrap: anywhere; }
+ol.refs { padding-left: 1.4em; font-size: 0.93rem; }
+ol.refs li { margin-bottom: 8px; overflow-wrap: anywhere; }
+
+footer { margin-top: 48px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--sub); font-size: 0.88rem; }
+
+@media (max-width: 680px) {
+  .hero h1 { font-size: 1.55rem; }
+  .q-table td.sub, .q-table th.sub { display: none; }
+}
+@media print {
+  .topbar, nav.toc, header.hero .actions, .toolbar, footer { display: none !important; }
+  body { background: #fff; font-size: 10.5pt; }
+  header.hero { background: #fff; color: var(--ink); padding: 0 0 12px; }
+  .card { border: 0; padding: 0; }
+}
